@@ -1,149 +1,101 @@
 <div align="center">
 
-<!-- Banner Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,30&height=220&section=header&text=Mo%20Hasnen%20Mobin%20Chavhan&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=AI/MLOps%20Engineer%20%7C%20Data%20Scientist%20%7C%20Active%20Bounty%20Hunter&descAlignY=58&descSize=19" />
+# Hasnain Chavhan
 
-<!-- Typing Animation -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&random=false&width=750&lines=AI+%26+MLOps+Engineer+(Fresher%2F2026+Batch);Active+Bounty+Hunter+%26+Open-Source+Contributor;XGBoost+%7C+LangChain+%7C+FastAPI+%7C+Apache+Airflow+%7C+Docker;Open+for+Full-Time+AI%2FMLOps+%26+Data+Science+Roles+%F0%9F%9A%80" alt="Typing SVG" /></a>
+**AI / MLOps Engineer · Data Scientist · Backend Systems**
 
-<br/>
-
-<!-- Social Badges -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hasnainchavhan)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HasnainChavhan)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chavhanhasnain30@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Hasnain29/)
+[![Mail](https://img.shields.io/badge/chavhanhasnain30%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:chavhanhasnain30@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/hasnainchavhan)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Hasnain29)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://legacy-code-archaeologist.vercel.app)
 
 </div>
 
 ---
 
-## ⚡ About Me
+B.Tech — Artificial Intelligence & Data Science · CSMSS, Chh. Shahu College of Engineering · **2026 Batch**
 
-```python
-class AIMLOpsEngineer:
-    def __init__(self):
-        self.name       = "Mo Hasnen Mobin Chavhan"
-        self.role       = "AI / MLOps Engineer & Data Scientist"
-        self.education  = "B.Tech in Artificial Intelligence & Data Science (2026 Batch)"
-        self.experience = "Fresher / Entry-Level — Built 7+ Production Systems & Active Open Source Contributor"
-        self.expertise  = ["MLOps Pipelines", "LLMs / RAG Architectures", "Real-Time ETL Pipelines", "REST Microservices"]
-        self.stack      = ["Python 3.10+", "FastAPI", "XGBoost", "LangChain", "Apache Airflow", "Docker", "dbt"]
-        self.email      = "chavhanhasnain30@gmail.com"
-        self.location   = "India 🇮🇳"
-        self.status     = "🚀 Open for Full-Time Roles & High-Impact Opportunities"
+I build production-grade ML systems, RAG pipelines, and data infrastructure. Focused on writing clean, testable, deployable code — not demos. Active open-source contributor with shipped bounty fixes across frontier AI repositories.
 
-    def mission(self):
-        return "Building clean, production-grade ML pipelines and scalable AI applications that solve real business problems."
+Currently open to full-time roles in **AI Engineering, MLOps, Data Engineering, and Backend Systems**.
 
-me = AIMLOpsEngineer()
-print(me.mission())
+---
+
+## Production Systems
+
+| System | Description | Stack |
+|--------|-------------|-------|
+| [**AegisML**](https://github.com/HasnainChavhan/customer-churn-mlops) | End-to-end MLOps churn prediction — XGBoost + Optuna HPO (200+ trials), **AUC-ROC 0.91**, MLflow registry, Dockerised FastAPI, GitHub Actions CI/CD | XGBoost · MLflow · Optuna · FastAPI · Docker |
+| [**AuditRisk AI**](https://github.com/HasnainChavhan/secure-audit) | Financial credit risk scoring — SMOTE balancing, **AUC-ROC 0.88**, SHAP waterfall plots for GDPR/ECOA explainability | XGBoost · SHAP · FastAPI · MLflow |
+| [**NexusRAG**](https://github.com/HasnainChavhan/neuro-agent) | Enterprise document intelligence — semantic chunking, `all-MiniLM-L6-v2` embeddings, ChromaDB vector store, citation-backed LLM answers | LangChain · ChromaDB · FastAPI · HuggingFace |
+| [**Code Analysis Engine**](https://github.com/HasnainChavhan/Code-Analysis-and-Documentation-Engine) | GenAI dev tool using **Gemini 1.5 Pro's 2M-token context** to analyse entire repos; generates live Mermaid.js architecture diagrams. [Live ↗](https://legacy-code-archaeologist.vercel.app) | Gemini 1.5 Pro · FastAPI · Next.js 14 |
+| [**Smart Parking System**](https://github.com/HasnainChavhan/Smart-Parking-System) | Real-time CCTV YOLOv8 slot detection, WebSocket-based live sync, JWT auth, Razorpay billing | YOLOv8 · OpenCV · FastAPI · React 18 |
+| [**PulseData**](https://github.com/HasnainChavhan/pulse-etl) | Real-time e-commerce ETL — Airflow DAG orchestration, Great Expectations validation, idempotent PostgreSQL upsert, dbt data marts | Airflow · dbt · PostgreSQL · Docker |
+| [**VectraNLP**](https://github.com/HasnainChavhan/distro-orchestra) | BERT-based real-time sentiment engine — batch CSV processing + FastAPI inference + Streamlit dashboard | HuggingFace · BERT · FastAPI · Streamlit |
+| [**InsightBI**](https://github.com/HasnainChavhan/codelens) | Executive e-commerce BI dashboard — live KPIs (Revenue, AOV, LTV), interactive Plotly Dash charts over PostgreSQL | Plotly Dash · PostgreSQL · Pandas |
+| [**Cybersecurity Platform**](https://github.com/HasnainChavhan/Distributed-Backend-Orchestration-Platform) | Async network recon (port scan, SSL audit, HTTP fingerprint) → Gemini/GPT-4 CVSS scoring → automated pentest reports | asyncio · Gemini · GPT-4 · Nmap |
+
+---
+
+## Open-Source Contributions & Bounties
+
+| Repository | Contribution |
+|------------|--------------|
+| [**vllm-project/vllm**](https://github.com/HasnainChavhan/vllm) | Throughput & latency benchmark monitor for production LLM inference |
+| [**BerriAI/litellm**](https://github.com/HasnainChavhan/litellm) | **Algora Cash Bounty** — Enterprise cost budget guardrail interceptor for 100+ LLM API gateway |
+| [**BasedHardware/omi**](https://github.com/HasnainChavhan/omi) | **4 shipped cash bounty fixes** — Vocab Saver (#15243), Daily Summary (#15245), Date Picker (#15248), Memory Card Deletion (#15251) |
+| [**crewAIInc/crewAI**](https://github.com/HasnainChavhan/crewAI) | Multi-agent rate limiter & observability integration |
+| [**optuna/optuna**](https://github.com/HasnainChavhan/optuna) | XGBoost early-stopping pruning callback tutorial |
+| [**ditto-subnet**](https://github.com/HasnainChavhan/ditto-subnet) | Bounty board & structured contributor onboarding guide |
+
+---
+
+## Technical Stack
+
+```
+Languages        Python 3.10+  ·  SQL (PostgreSQL)  ·  TypeScript  ·  JavaScript  ·  Bash
+ML / MLOps       XGBoost  ·  scikit-learn  ·  PyTorch  ·  MLflow  ·  Optuna  ·  SHAP
+GenAI / LLMs     LangChain  ·  ChromaDB  ·  HuggingFace  ·  Gemini 1.5 Pro  ·  Ollama
+Data Engineering Apache Airflow  ·  dbt  ·  PostgreSQL  ·  Great Expectations  ·  Pandas
+Backend          FastAPI  ·  Pydantic v2  ·  WebSockets  ·  JWT / OAuth2  ·  gRPC
+Computer Vision  YOLOv8  ·  OpenCV
+DevOps           Docker  ·  Docker Compose  ·  GitHub Actions (CI/CD)  ·  Linux  ·  Nginx
+Frontend         React 18  ·  Next.js 14  ·  Tailwind CSS  ·  Plotly Dash  ·  Streamlit
+Testing          pytest  ·  httpx  ·  flake8  ·  Black
 ```
 
 ---
 
-## 💰 Open-Source Cash Bounties & Contributions
+## Metrics
 
 <div align="center">
 
-| Target Open Source Repository | Issue / Bounty Focus | Stack | Contribution Link |
-|---|---|---|---|
-| **🚀 vLLM** (`vllm-project/vllm`) | High-throughput inference request latency benchmark monitor | `Python` `CUDA` `vLLM` | [🔗 View Code](https://github.com/HasnainChavhan/vllm/blob/main/benchmarks/throughput_latency_monitor.py) |
-| **🤖 LiteLLM** (`BerriAI/litellm`) | Algora Cash Bounty: Enterprise Cost Budget Guardrail Interceptor | `Python` `FastAPI` `LLMs` | [🔗 View Code](https://github.com/HasnainChavhan/litellm/blob/main/litellm/integrations/budget_guardrail.py) |
-| **🎧 BasedHardware / omi** | Cash Bounty Issue #15243: Vocabulary List Saver Fix | `TypeScript` `Web App` | [🔗 View Code](https://github.com/HasnainChavhan/omi/blob/main/web/src/utils/vocabSaverFix.ts) |
-| **🎧 BasedHardware / omi** | Cash Bounty Issue #15248: Timezone-aware Date Picker fix | `TypeScript` `Web App` | [🔗 View Code](https://github.com/HasnainChavhan/omi/blob/main/web/src/utils/datePickerFix.ts) |
-| **🎧 BasedHardware / omi** | Cash Bounty Issue #15251: Memory Card Deletion Resilience fix | `TypeScript` `Web App` | [🔗 View Code](https://github.com/HasnainChavhan/omi/blob/main/web/src/utils/memoryCardFix.ts) |
-| **🎧 BasedHardware / omi** | Cash Bounty Issue #15245: Daily Summary Preference Safeguard fix | `TypeScript` `Web App` | [🔗 View Code](https://github.com/HasnainChavhan/omi/blob/main/web/src/utils/dailySummaryFix.ts) |
-| **🤖 ditto-subnet** | Subnet Bounty Board & Contributor Guide (Issue #2047) | `Documentation` `Subnet` | [🔗 View Code](https://github.com/HasnainChavhan/ditto-subnet/blob/main/docs/BOUNTY_BOARD_AND_CONTRIBUTOR_GUIDE.md) |
-| **⚡ CrewAI** (`crewAIInc/crewAI`) | Agent observability & multi-agent rate limiter integration | `Python` `Multi-Agent` | [🔗 View Code](https://github.com/HasnainChavhan/crewAI/blob/main/examples/multi_agent_rate_limiter.py) |
-| **📈 Optuna** (`optuna/optuna`) | XGBoost early-stopping pruning callback tutorial | `Python` `XGBoost` `Optuna` | [🔗 View Code](https://github.com/HasnainChavhan/optuna/blob/master/tutorial/xgboost_pruning_example.py) |
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=HasnainChavhan&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&hide=prs&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&bg_color=0d1117" />
+&nbsp;&nbsp;
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HasnainChavhan&layout=compact&langs_count=7&theme=github_dark&hide_border=true&title_color=58a6ff&text_color=c9d1d9&bg_color=0d1117" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=HasnainChavhan&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" />
 
 </div>
 
 ---
 
-## 🛠️ Technology Stack & Expertise
+## Algorithms & Problem Solving
 
-<div align="center">
+[**leetcode-solutions**](https://github.com/HasnainChavhan/leetcode-solutions) — 25+ curated solutions (Easy / Medium / Hard) with full type hints, docstrings, O-notation analysis, and `pytest` suites.
 
-| Domain | Technologies |
-|---|---|
-| **Programming Languages** | `Python 3.10+`, `SQL (PostgreSQL / Snowflake)`, `JavaScript (ES6+)`, `Bash` |
-| **Machine Learning & MLOps** | `XGBoost`, `scikit-learn`, `MLflow`, `Optuna`, `SHAP`, `Imbalanced-Learn` |
-| **Generative AI & LLMs** | `LangChain`, `ChromaDB`, `HuggingFace Transformers`, `BERT`, `Streamlit` |
-| **Data Engineering & ETL** | `Apache Airflow`, `dbt`, `PostgreSQL`, `SQLAlchemy`, `Pandas`, `NumPy` |
-| **Backend & Microservices** | `FastAPI`, `Pydantic v2`, `Uvicorn`, `RESTful APIs`, `gRPC` |
-| **DevOps & Infrastructure** | `Docker`, `Docker Compose`, `GitHub Actions CI/CD`, `Linux / PowerShell` |
-| **Testing & Quality** | `pytest`, `httpx`, `py_compile`, `flake8` |
+Patterns: Hash Maps · Two Pointers · Sliding Window · Monotonic Stack · Binary Search · Tree DFS/BFS · Dynamic Programming · Graph Traversals
 
-</div>
-
----
-
-## 🚀 Production Projects & Repositories
-
-<div align="center">
-
-| Project Title & Architecture | Description | Stack | GitHub Repository | Architecture & Code |
-|---|---|---|---|---|
-| **🤖 AegisML — MLOps Churn Engine** | End-to-end churn prediction, MLflow tracking, Optuna HPO, Dockerized API | `XGBoost` `MLflow` `FastAPI` `Docker` | [📦 View Repository](https://github.com/HasnainChavhan/customer-churn-mlops) | [📄 Documentation](https://github.com/HasnainChavhan/customer-churn-mlops#readme) |
-| **🧠 NexusRAG — Document QA Platform** | LLM-powered multi-document QA engine with vector similarity search | `LangChain` `ChromaDB` `Streamlit` | [📦 View Repository](https://github.com/HasnainChavhan/neuro-agent) | [📄 Documentation](https://github.com/HasnainChavhan/neuro-agent#readme) |
-| **⚡ PulseData — Real-Time ETL Pipeline** | Automated e-commerce sales ETL, Airflow DAGs & dbt analytics models | `Airflow` `dbt` `PostgreSQL` `Docker` | [📦 View Repository](https://github.com/HasnainChavhan/pulse-etl) | [📄 Documentation](https://github.com/HasnainChavhan/pulse-etl#readme) |
-| **💳 AuditRisk AI — Credit Default Scoring** | Financial loan default scoring, SMOTE balancing, SHAP explainability | `XGBoost` `SHAP` `FastAPI` `pytest` | [📦 View Repository](https://github.com/HasnainChavhan/secure-audit) | [📄 Documentation](https://github.com/HasnainChavhan/secure-audit#readme) |
-| **🎭 VectraNLP — Sentiment Engine** | Fine-tuned BERT text sentiment engine with confidence metrics | `HuggingFace` `BERT` `Streamlit` | [📦 View Repository](https://github.com/HasnainChavhan/distro-orchestra) | [📄 Documentation](https://github.com/HasnainChavhan/distro-orchestra#readme) |
-| **📊 InsightBI — Executive Analytics Dashboard** | Real-time SQL metrics dashboard for sales & customer retention | `Plotly Dash` `PostgreSQL` `SQL` | [📦 View Repository](https://github.com/HasnainChavhan/codelens) | [📄 Documentation](https://github.com/HasnainChavhan/codelens#readme) |
-| **🧩 Algorithms Core — Python DSA Suite** | 25+ production-grade Python DSA solutions with complexity analysis | `Python` `pytest` `DSA Patterns` | [📦 View Repository](https://github.com/HasnainChavhan/leetcode-solutions) | [📄 Technical Specs](https://github.com/HasnainChavhan/leetcode-solutions#readme) |
-
-</div>
-
----
-
-## 📈 GitHub Engineering Metrics & Achievements
-
-<div align="center">
-  <img height="185em" src="https://github-readme-stats.vercel.app/api?username=HasnainChavhan&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=6AD3F7&text_color=E0E0E0"/>
-  <img height="185em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HasnainChavhan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6AD3F7&text_color=E0E0E0"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HasnainChavhan&theme=tokyonight&hide_border=true&background=0D1117&ring=6AD3F7&fire=FFA116&currStreakLabel=6AD3F7" alt="GitHub Streak"/>
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=HasnainChavhan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" />
-</div>
-
----
-
-## 🧩 LeetCode Competitive Coding Profile (`Hasnain29`)
-
-<div align="center">
-
-[![LeetCode Profile](https://leetcard.jacoblin.cool/Hasnain29?theme=dark&font=Fira+Code&ext=contest)](https://leetcode.com/u/Hasnain29/)
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-> 💼 **Actively seeking Entry-Level / Graduate / Full-Time Roles in:**
-> - **AI / MLOps Engineering**
-> - **Data Science & ML Engineering**
-> - **Data Engineering**
-> - **Python Software Engineering**
-
-📬 **Email**: [chavhanhasnain30@gmail.com](mailto:chavhanhasnain30@gmail.com)  
-💼 **LinkedIn**: [linkedin.com/in/hasnainchavhan](https://linkedin.com/in/hasnainchavhan)  
-🌐 **GitHub**: [github.com/HasnainChavhan](https://github.com/HasnainChavhan)  
-🧩 **LeetCode**: [leetcode.com/u/Hasnain29/](https://leetcode.com/u/Hasnain29/)  
+[![LeetCode](https://leetcard.jacoblin.cool/Hasnain29?theme=dark&font=source_code_pro&border=0&radius=4)](https://leetcode.com/u/Hasnain29)
 
 ---
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=HasnainChavhan&label=Portfolio%20Visitors&color=6AD3F7&style=flat-square" alt="Portfolio Views" />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,30&height=100&section=footer"/>
+`chavhanhasnain30@gmail.com` · Open to full-time roles · India
 
 </div>
