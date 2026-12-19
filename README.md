@@ -13,7 +13,7 @@ I build and explore document intelligence, ML pipelines, backend APIs, and data 
 | Application | Live deployment | What you can try |
 | --- | --- | --- |
 | Kira Document Evidence | [Open](https://kira-document-evidence.onrender.com/) | Text and PDF evidence retrieval with source labels |
-| Kira Multilingual TTS | [Open](https://kira-multilingual-tts.onrender.com/) | Neural MP3 speech creation in four Indian languages |
+| Kira Speech Studio | [Open](https://kira-multilingual-tts.onrender.com/) | Neural MP3 speech creation in four Indian languages |
 | AegisML | [Open](https://aegisml-churn.onrender.com/) | Live synthetic-data XGBoost inference and measured model metrics |
 | PulseETL | [Open](https://pulse-etl-workspace.onrender.com/) | Interactive data normalization, validation and deduplication |
 | LeadForge | [Open](https://hasnainchavhan.github.io/apps/leadforge/) | Local dataset import, filtering and CSV export |
@@ -26,11 +26,11 @@ Python applications use free hosting; expect cold starts. The above workflows ha
 
 | Project | What it explores | Technologies |
 | --- | --- | --- |
-| [**NeuroAgent**](https://github.com/HasnainChavhan/neuro-agent) | Document retrieval and question answering using FastAPI, LangChain and ChromaDB. | Python · FastAPI · ChromaDB |
+| [**NexusRAG**](https://github.com/HasnainChavhan/neuro-agent) | Document retrieval and question answering using FastAPI, LangChain and ChromaDB. | Python · FastAPI · ChromaDB |
 | [**AegisML**](https://github.com/HasnainChavhan/customer-churn-mlops) | Churn prediction pipeline with model training, experiment tracking and inference API. | XGBoost · Optuna · MLflow |
-| [**Code Analysis Engine**](https://github.com/HasnainChavhan/Code-Analysis-and-Documentation-Engine) | Repository exploration, architecture visualization and code Q&A. | Next.js · FastAPI · Gemini |
-| [**Smart Parking**](https://github.com/HasnainChavhan/Smart-Parking-System) | Computer vision-assisted parking occupancy, slot reservations and live updates. | YOLOv8 · FastAPI · React |
-| [**PulseData**](https://github.com/HasnainChavhan/pulse-etl) | E-commerce data extraction, validation, transformation and warehouse loading. | Airflow · PostgreSQL · dbt |
+| [**CodeAtlas**](https://github.com/HasnainChavhan/Code-Analysis-and-Documentation-Engine) | Repository exploration, architecture visualization and code Q&A. | Next.js · FastAPI · Gemini |
+| [**ParkSight**](https://github.com/HasnainChavhan/Smart-Parking-System) | Computer vision-assisted parking occupancy, slot reservations and live updates. | YOLOv8 · FastAPI · React |
+| [**PulseETL**](https://github.com/HasnainChavhan/pulse-etl) | E-commerce data extraction, validation, transformation and warehouse loading. | Airflow · PostgreSQL · dbt |
 | [**Catalyst IDE**](https://github.com/HasnainChavhan/Catalyst-IDE-The-Ultimate) | Browser-based developer workspace with editor, task tracking and agent interface. | React · Vite · Monaco |
 
 See the [complete project directory](https://hasnainchavhan.github.io/#projects) for the remaining original repositories. Browser demos are scoped, local implementations of selected concepts; they are not claims that the original full-stack services are publicly hosted.
@@ -54,7 +54,7 @@ Direct links to upstream pull requests; status may change. A closed PR is not ne
 
 ## Algorithms
 
-[Python DSA solutions](https://github.com/HasnainChavhan/leetcode-solutions) — practice organized by arrays, binary search, sliding window, stacks, dynamic programming, graphs, and trees.
+[AlgoLab — Python DSA solutions](https://github.com/HasnainChavhan/leetcode-solutions) — practice organized by arrays, binary search, sliding window, stacks, dynamic programming, graphs, and trees.
 
 ## Contact
 
