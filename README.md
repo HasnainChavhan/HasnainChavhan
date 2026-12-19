@@ -14,6 +14,7 @@ I build and explore document intelligence, ML pipelines, backend APIs, and data 
 | --- | --- | --- |
 | Kira Document Evidence | [Open](https://kira-document-evidence.onrender.com/) | Text and PDF evidence retrieval with source labels |
 | Kira Multilingual TTS | [Open](https://kira-multilingual-tts.onrender.com/) | Neural MP3 speech creation in four Indian languages |
+| AegisML | [Open](https://aegisml-churn.onrender.com/) | Live synthetic-data XGBoost inference and measured model metrics |
 | LeadForge | [Open](https://hasnainchavhan.github.io/apps/leadforge/) | Local dataset import, filtering and CSV export |
 
 Python applications use free hosting; expect cold starts. The above workflows have been exercised in a live browser.
