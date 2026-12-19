@@ -6,7 +6,7 @@ B.Tech — Artificial Intelligence & Data Science · CSMSS, Chh. Shahu College o
 
 I build and explore document intelligence, ML pipelines, backend APIs, and data infrastructure. My portfolio emphasizes reproducible setup, readable architecture, honest evaluation, and practical engineering trade-offs.
 
-[Engineering portfolio](https://hasnainchavhan.github.io/) · [Interactive demo lab](https://hasnainchavhan.github.io/lab.html) · [LinkedIn](https://linkedin.com/in/hasnainchavhan) · [LeetCode](https://leetcode.com/u/Hasnain29) · [Email](mailto:chavhanhasnain30@gmail.com)
+[Engineering portfolio](https://hasnainchavhan.github.io/) · [Interactive demo lab](https://hasnainchavhan.github.io/lab.html) · [LinkedIn](https://linkedin.com/in/hasnain-chavhan-406234246) · [LeetCode](https://leetcode.com/u/Hasnain29) · [Email](mailto:chavhanhasnain30@gmail.com)
 
 ## Live applications
 
@@ -26,12 +26,12 @@ Python applications use free hosting; expect cold starts. The above workflows ha
 
 | Project | What it explores | Technologies |
 | --- | --- | --- |
-| [**NexusRAG**](https://github.com/HasnainChavhan/neuro-agent) | Document retrieval and question answering using FastAPI, LangChain and ChromaDB. | Python · FastAPI · ChromaDB |
-| [**AegisML**](https://github.com/HasnainChavhan/customer-churn-mlops) | Churn prediction pipeline with model training, experiment tracking and inference API. | XGBoost · Optuna · MLflow |
-| [**CodeAtlas**](https://github.com/HasnainChavhan/Code-Analysis-and-Documentation-Engine) | Repository exploration, architecture visualization and code Q&A. | Next.js · FastAPI · Gemini |
-| [**ParkSight**](https://github.com/HasnainChavhan/Smart-Parking-System) | Computer vision-assisted parking occupancy, slot reservations and live updates. | YOLOv8 · FastAPI · React |
-| [**PulseETL**](https://github.com/HasnainChavhan/pulse-etl) | E-commerce data extraction, validation, transformation and warehouse loading. | Airflow · PostgreSQL · dbt |
-| [**Catalyst IDE**](https://github.com/HasnainChavhan/Catalyst-IDE-The-Ultimate) | Browser-based developer workspace with editor, task tracking and agent interface. | React · Vite · Monaco |
+| [**NexusRAG**](https://github.com/HasnainChavhan/neuro-agent) | FastAPI document ingestion, ChromaDB embedding retrieval, and context-grounded question answering. | Python · FastAPI · ChromaDB |
+| [**AegisML**](https://github.com/HasnainChavhan/customer-churn-mlops) | Reproducible XGBoost training, held-out synthetic evaluation, MLflow tracking, and a live inference API. | XGBoost · Optuna · MLflow |
+| [**CodeAtlas**](https://github.com/HasnainChavhan/Code-Analysis-and-Documentation-Engine) | Explore repository architecture, generate dependency diagrams, and query source code. | Next.js · FastAPI · Gemini |
+| [**ParkSight**](https://github.com/HasnainChavhan/Smart-Parking-System) | Computer vision occupancy detection, parking reservations, and WebSocket updates. | YOLOv8 · FastAPI · React |
+| [**PulseETL**](https://github.com/HasnainChavhan/pulse-etl) | Normalize, validate, deduplicate, and inspect e-commerce event records; live isolated Python transform workspace. | Airflow · PostgreSQL · dbt |
+| [**Catalyst IDE**](https://github.com/HasnainChavhan/Catalyst-IDE-The-Ultimate) | Browser-based code editor, development activity dashboard, and task management. | React · Vite · Monaco |
 
 See the [complete project directory](https://hasnainchavhan.github.io/#projects) for the remaining original repositories. Browser demos are scoped, local implementations of selected concepts; they are not claims that the original full-stack services are publicly hosted.
 
