@@ -8,6 +8,16 @@ I build and explore document intelligence, ML pipelines, backend APIs, and data 
 
 [Engineering portfolio](https://hasnainchavhan.github.io/) · [Interactive demo lab](https://hasnainchavhan.github.io/lab.html) · [LinkedIn](https://linkedin.com/in/hasnainchavhan) · [LeetCode](https://leetcode.com/u/Hasnain29) · [Email](mailto:chavhanhasnain30@gmail.com)
 
+## Live applications
+
+| Application | Live deployment | What you can try |
+| --- | --- | --- |
+| Kira Document Evidence | [Open](https://kira-document-evidence.onrender.com/) | Text and PDF evidence retrieval with source labels |
+| Kira Multilingual TTS | [Open](https://kira-multilingual-tts.onrender.com/) | Neural MP3 speech creation in four Indian languages |
+| LeadForge | [Open](https://hasnainchavhan.github.io/apps/leadforge/) | Local dataset import, filtering and CSV export |
+
+Python applications use free hosting; expect cold starts. The above workflows have been exercised in a live browser.
+
 ## Featured projects
 
 | Project | What it explores | Technologies |
