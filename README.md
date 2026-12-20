@@ -12,6 +12,7 @@ I build and explore document intelligence, ML pipelines, backend APIs, and data 
 
 | Application | Live deployment | What you can try |
 | --- | --- | --- |
+| LedgerBridge | [Open](https://ledgerbridge-byz1.onrender.com/) | Payment reconciliation, multi-currency settlement exceptions and dispute workflow with audit history |
 | Kira Document Evidence | [Open](https://kira-document-evidence.onrender.com/) | Text and PDF evidence retrieval with source labels |
 | Kira Speech Studio | [Open](https://kira-multilingual-tts.onrender.com/) | Neural MP3 speech creation in four Indian languages |
 | AegisML | [Open](https://aegisml-churn.onrender.com/) | Live synthetic-data XGBoost inference and measured model metrics |
@@ -28,6 +29,7 @@ Python applications use free hosting; expect cold starts. The above workflows ha
 
 | Project | What it explores | Technologies |
 | --- | --- | --- |
+| [**LedgerBridge**](https://github.com/HasnainChavhan/ledgerbridge) | Deterministic card settlement reconciliation, versioned dispute reviews, and audit integrity verification. | Python · FastAPI · SQLite · Docker |
 | [**NexusRAG**](https://github.com/HasnainChavhan/nexusrag) | FastAPI document ingestion, ChromaDB embedding retrieval, and context-grounded question answering. | Python · FastAPI · ChromaDB |
 | [**AegisML**](https://github.com/HasnainChavhan/aegisml) | Reproducible XGBoost training, held-out synthetic evaluation, MLflow tracking, and a live inference API. | XGBoost · Optuna · MLflow |
 | [**CodeAtlas**](https://github.com/HasnainChavhan/codeatlas) | Explore repository architecture, generate dependency diagrams, and query source code. | Next.js · FastAPI · Gemini |
