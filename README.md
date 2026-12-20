@@ -1,65 +1,43 @@
 # Hasnain Chavhan
 
-**AI / MLOps · Backend Systems · Data Engineering**
+I build Python APIs, data pipelines and machine learning systems. My recent work focuses on tracing payment discrepancies, validating incoming records and serving trained models.
 
-B.Tech — Artificial Intelligence & Data Science · CSMSS, Chh. Shahu College of Engineering · 2026 cohort · India
+[Portfolio](https://hasnainchavhan.github.io/) · [LinkedIn](https://linkedin.com/in/hasnain-chavhan-406234246) · [Email](mailto:chavhanhasnain30@gmail.com) · [LeetCode](https://leetcode.com/u/Hasnain29)
 
-I build and explore document intelligence, ML pipelines, backend APIs, and data infrastructure. My portfolio emphasizes reproducible setup, readable architecture, honest evaluation, and practical engineering trade-offs.
+## Selected engineering work
 
-[Engineering portfolio](https://hasnainchavhan.github.io/) · [Interactive demo lab](https://hasnainchavhan.github.io/lab.html) · [LinkedIn](https://linkedin.com/in/hasnain-chavhan-406234246) · [LeetCode](https://leetcode.com/u/Hasnain29) · [Email](mailto:chavhanhasnain30@gmail.com)
+### [LedgerBridge](https://github.com/HasnainChavhan/ledgerbridge) · Payment reconciliation
 
-## Live applications
+A fictional processor payout is $52.88 higher than expected. Five exceptions explain the difference. Open **PAY-005** to see why the engine counts both settlement rows in the total but refuses to match either one automatically.
 
-| Application | Live deployment | What you can try |
+The API keeps currencies separate and records dispute updates in a transaction. The tests cover conflicting writes, incomplete audit histories and 200 randomized batches.
+
+[Inspect the batch](https://ledgerbridge-byz1.onrender.com/) · [Reconciliation code](https://github.com/HasnainChavhan/ledgerbridge/blob/main/ledgerbridge/reconcile.py) · [Test results](https://github.com/HasnainChavhan/ledgerbridge/actions/runs/50587451262)
+
+| Project | What to try | Implementation |
 | --- | --- | --- |
-| LedgerBridge | [Open](https://ledgerbridge-byz1.onrender.com/) | Payment reconciliation, multi-currency settlement exceptions and dispute workflow with audit history |
-| Kira Document Evidence | [Open](https://kira-document-evidence.onrender.com/) | Text and PDF evidence retrieval with source labels |
-| Kira Speech Studio | [Open](https://kira-multilingual-tts.onrender.com/) | Neural MP3 speech creation in four Indian languages |
-| AegisML | [Open](https://aegisml-churn.onrender.com/) | Live synthetic-data XGBoost inference and measured model metrics |
-| PulseETL | [Open](https://pulse-etl-workspace.onrender.com/) | Interactive data normalization, validation and deduplication |
-| CodeLens BI | [Open](https://codelens-bi.onrender.com/) | Interactive SQL analytics over a fictional sales dataset |
-| Catalyst IDE | [Open](https://catalyst-ide.onrender.com/) | Local source editing, static syntax analysis and task management |
-| LeadForge | [Open](https://hasnainchavhan.github.io/apps/leadforge/) | Local dataset import, filtering and CSV export |
+| [AegisML](https://github.com/HasnainChavhan/aegisml) | [Run a churn prediction](https://aegisml-churn.onrender.com/) and compare it with held-out metrics on synthetic data. | XGBoost, MLflow, FastAPI |
+| [PulseETL](https://github.com/HasnainChavhan/pulse-etl) | [Process an event batch](https://pulse-etl-workspace.onrender.com/) and inspect rejected and duplicate records. | Python, data validation, SQL |
+| [Catalyst IDE](https://github.com/HasnainChavhan/catalyst-ide) | [Analyze a TypeScript file](https://catalyst-ide.onrender.com/), export the workspace and restore it locally. | React, Babel, Vite |
+| [CodeLens BI](https://github.com/HasnainChavhan/codelens-bi) | [Filter sample orders](https://codelens-bi.onrender.com/) and compare revenue and customer segments. | SQL, pandas, Dash |
 
-[Project deployment and verification map](https://github.com/HasnainChavhan/HasnainChavhan.github.io/blob/main/docs/DEPLOYMENT_STATUS.md)
+More live applications include [Kira Document Evidence](https://kira-document-evidence.onrender.com/), [Kira Speech Studio](https://kira-multilingual-tts.onrender.com/) and [LeadForge](https://hasnainchavhan.github.io/apps/leadforge/).
 
-Python applications use free hosting; expect cold starts. The above workflows have been exercised in a live browser.
+[All projects](https://hasnainchavhan.github.io/#projects) · [Deployment and testing notes](https://github.com/HasnainChavhan/HasnainChavhan.github.io/blob/main/docs/DEPLOYMENT_STATUS.md) · [Python algorithms](https://github.com/HasnainChavhan/algolab)
 
-## Featured projects
+Free web services may take a moment to start. Use fictional examples in the public demos.
 
-| Project | What it explores | Technologies |
-| --- | --- | --- |
-| [**LedgerBridge**](https://github.com/HasnainChavhan/ledgerbridge) | Deterministic card settlement reconciliation, versioned dispute reviews, and audit integrity verification. | Python · FastAPI · SQLite · Docker |
-| [**NexusRAG**](https://github.com/HasnainChavhan/nexusrag) | FastAPI document ingestion, ChromaDB embedding retrieval, and context-grounded question answering. | Python · FastAPI · ChromaDB |
-| [**AegisML**](https://github.com/HasnainChavhan/aegisml) | Reproducible XGBoost training, held-out synthetic evaluation, MLflow tracking, and a live inference API. | XGBoost · Optuna · MLflow |
-| [**CodeAtlas**](https://github.com/HasnainChavhan/codeatlas) | Explore repository architecture, generate dependency diagrams, and query source code. | Next.js · FastAPI · Gemini |
-| [**ParkSight**](https://github.com/HasnainChavhan/parksight) | Computer vision occupancy detection, parking reservations, and WebSocket updates. | YOLOv8 · FastAPI · React |
-| [**PulseETL**](https://github.com/HasnainChavhan/pulse-etl) | Normalize, validate, deduplicate, and inspect e-commerce event records; live isolated Python transform workspace. | Airflow · PostgreSQL · dbt |
-| [**Catalyst IDE**](https://github.com/HasnainChavhan/catalyst-ide) | Local source editing, JavaScript/TypeScript/JSON syntax diagnostics and task management. | React · Vite · Babel parser |
+## Open-source work
 
-See the [complete project directory](https://hasnainchavhan.github.io/#projects) for the remaining original repositories. Browser demos are scoped, local implementations of selected concepts; they are not claims that the original full-stack services are publicly hosted.
+Selected pull requests with code, review discussion and current status on GitHub.
 
-## Open-source activity
+- [AstralDeep / LETS](https://github.com/AstralDeep/LETS/pull/88) — Client limits, deadline handling and resource ownership
+- [BasedHardware / Omi](https://github.com/BasedHardware/omi/pull/15267) — Date picker behavior near midnight
+- [crewAI](https://github.com/crewAIInc/crewAI/pull/7863) — Semantic caching for agent memory
+- [Ditto](https://github.com/ditto-assistant/ditto-subnet/pull/2060) — Contributor documentation
 
-Direct links to upstream pull requests; status may change. A closed PR is not necessarily merged.
+## Background
 
-- [AstralDeep/LETS — fix(client): validate finite limits, preserve injected client ownership, and include admission wait in deadline](https://github.com/AstralDeep/LETS/pull/88) — closed
-- [crewAIInc/crewAI — feat(memory): Implement Advanced Semantic Cache for Agents (Bounty)](https://github.com/crewAIInc/crewAI/pull/7863) — closed
-- [ditto-assistant/ditto-subnet — docs: Add SN118 bounty board and contributor guide (Issue #2047)](https://github.com/ditto-assistant/ditto-subnet/pull/2060) — open
-- [BasedHardware/omi — fix(web): resolve date picker timezone offset near midnight ](https://github.com/BasedHardware/omi/pull/15267) — closed
+B.Tech in Artificial Intelligence & Data Science · CSMSS, Chh. Shahu College of Engineering · 2026 cohort · India
 
-## Engineering toolkit
-
-- **Languages:** Python, SQL, JavaScript, TypeScript
-- **ML and MLOps:** XGBoost, scikit-learn, MLflow, Optuna, SHAP
-- **Generative AI:** LangChain, Hugging Face, ChromaDB, retrieval pipelines
-- **Data and backend:** FastAPI, PostgreSQL, Airflow, dbt, Docker
-- **Frontend:** React, Next.js, Streamlit, Plotly Dash
-
-## Algorithms
-
-[AlgoLab — Python DSA solutions](https://github.com/HasnainChavhan/algolab) — practice organized by arrays, binary search, sliding window, stacks, dynamic programming, graphs, and trees.
-
-## Contact
-
-Open to AI engineering, MLOps, data engineering, and backend engineering conversations. [Get in touch](mailto:chavhanhasnain30@gmail.com).
+I’m interested in backend, data and machine learning engineering roles. [Get in touch](mailto:chavhanhasnain30@gmail.com).
