@@ -16,6 +16,8 @@ I build and explore document intelligence, ML pipelines, backend APIs, and data 
 | Kira Speech Studio | [Open](https://kira-multilingual-tts.onrender.com/) | Neural MP3 speech creation in four Indian languages |
 | AegisML | [Open](https://aegisml-churn.onrender.com/) | Live synthetic-data XGBoost inference and measured model metrics |
 | PulseETL | [Open](https://pulse-etl-workspace.onrender.com/) | Interactive data normalization, validation and deduplication |
+| CodeLens BI | [Open](https://codelens-bi.onrender.com/) | Interactive SQL analytics over a fictional sales dataset |
+| Catalyst IDE | [Open](https://catalyst-ide.onrender.com/) | Local source editing, static syntax analysis and task management |
 | LeadForge | [Open](https://hasnainchavhan.github.io/apps/leadforge/) | Local dataset import, filtering and CSV export |
 
 [Project deployment and verification map](https://github.com/HasnainChavhan/HasnainChavhan.github.io/blob/main/docs/DEPLOYMENT_STATUS.md)
@@ -31,7 +33,7 @@ Python applications use free hosting; expect cold starts. The above workflows ha
 | [**CodeAtlas**](https://github.com/HasnainChavhan/Code-Analysis-and-Documentation-Engine) | Explore repository architecture, generate dependency diagrams, and query source code. | Next.js · FastAPI · Gemini |
 | [**ParkSight**](https://github.com/HasnainChavhan/Smart-Parking-System) | Computer vision occupancy detection, parking reservations, and WebSocket updates. | YOLOv8 · FastAPI · React |
 | [**PulseETL**](https://github.com/HasnainChavhan/pulse-etl) | Normalize, validate, deduplicate, and inspect e-commerce event records; live isolated Python transform workspace. | Airflow · PostgreSQL · dbt |
-| [**Catalyst IDE**](https://github.com/HasnainChavhan/Catalyst-IDE-The-Ultimate) | Browser-based code editor, development activity dashboard, and task management. | React · Vite · Monaco |
+| [**Catalyst IDE**](https://github.com/HasnainChavhan/Catalyst-IDE-The-Ultimate) | Local source editing, JavaScript/TypeScript/JSON syntax diagnostics and task management. | React · Vite · Babel parser |
 
 See the [complete project directory](https://hasnainchavhan.github.io/#projects) for the remaining original repositories. Browser demos are scoped, local implementations of selected concepts; they are not claims that the original full-stack services are publicly hosted.
 
