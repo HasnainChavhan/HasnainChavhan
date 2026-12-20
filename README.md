@@ -28,12 +28,12 @@ Python applications use free hosting; expect cold starts. The above workflows ha
 
 | Project | What it explores | Technologies |
 | --- | --- | --- |
-| [**NexusRAG**](https://github.com/HasnainChavhan/neuro-agent) | FastAPI document ingestion, ChromaDB embedding retrieval, and context-grounded question answering. | Python · FastAPI · ChromaDB |
-| [**AegisML**](https://github.com/HasnainChavhan/customer-churn-mlops) | Reproducible XGBoost training, held-out synthetic evaluation, MLflow tracking, and a live inference API. | XGBoost · Optuna · MLflow |
-| [**CodeAtlas**](https://github.com/HasnainChavhan/Code-Analysis-and-Documentation-Engine) | Explore repository architecture, generate dependency diagrams, and query source code. | Next.js · FastAPI · Gemini |
-| [**ParkSight**](https://github.com/HasnainChavhan/Smart-Parking-System) | Computer vision occupancy detection, parking reservations, and WebSocket updates. | YOLOv8 · FastAPI · React |
+| [**NexusRAG**](https://github.com/HasnainChavhan/nexusrag) | FastAPI document ingestion, ChromaDB embedding retrieval, and context-grounded question answering. | Python · FastAPI · ChromaDB |
+| [**AegisML**](https://github.com/HasnainChavhan/aegisml) | Reproducible XGBoost training, held-out synthetic evaluation, MLflow tracking, and a live inference API. | XGBoost · Optuna · MLflow |
+| [**CodeAtlas**](https://github.com/HasnainChavhan/codeatlas) | Explore repository architecture, generate dependency diagrams, and query source code. | Next.js · FastAPI · Gemini |
+| [**ParkSight**](https://github.com/HasnainChavhan/parksight) | Computer vision occupancy detection, parking reservations, and WebSocket updates. | YOLOv8 · FastAPI · React |
 | [**PulseETL**](https://github.com/HasnainChavhan/pulse-etl) | Normalize, validate, deduplicate, and inspect e-commerce event records; live isolated Python transform workspace. | Airflow · PostgreSQL · dbt |
-| [**Catalyst IDE**](https://github.com/HasnainChavhan/Catalyst-IDE-The-Ultimate) | Local source editing, JavaScript/TypeScript/JSON syntax diagnostics and task management. | React · Vite · Babel parser |
+| [**Catalyst IDE**](https://github.com/HasnainChavhan/catalyst-ide) | Local source editing, JavaScript/TypeScript/JSON syntax diagnostics and task management. | React · Vite · Babel parser |
 
 See the [complete project directory](https://hasnainchavhan.github.io/#projects) for the remaining original repositories. Browser demos are scoped, local implementations of selected concepts; they are not claims that the original full-stack services are publicly hosted.
 
@@ -56,7 +56,7 @@ Direct links to upstream pull requests; status may change. A closed PR is not ne
 
 ## Algorithms
 
-[AlgoLab — Python DSA solutions](https://github.com/HasnainChavhan/leetcode-solutions) — practice organized by arrays, binary search, sliding window, stacks, dynamic programming, graphs, and trees.
+[AlgoLab — Python DSA solutions](https://github.com/HasnainChavhan/algolab) — practice organized by arrays, binary search, sliding window, stacks, dynamic programming, graphs, and trees.
 
 ## Contact
 
