@@ -1,8 +1,8 @@
-# Hasnain Chavhan
+# Mo Hasnen Chavhan
 
 I build Python APIs, data pipelines and machine learning systems. My recent work focuses on tracing payment discrepancies, validating incoming records and serving trained models.
 
-[Portfolio](https://hasnainchavhan.github.io/) · [LinkedIn](https://linkedin.com/in/hasnain-chavhan-406234246) · [Email](mailto:chavhanhasnain30@gmail.com) · [LeetCode](https://leetcode.com/u/Hasnain29)
+[Portfolio](https://hasnainchavhan.github.io/) · [LinkedIn](https://www.linkedin.com/in/mo-hasnen-chavhan-406234246/) · [Email](mailto:chavhanhasnain30@gmail.com) · [LeetCode](https://leetcode.com/u/Hasnain29)
 
 ## Selected engineering work
 
