@@ -27,14 +27,13 @@ More live applications include [Kira Document Evidence](https://kira-document-ev
 
 Free web services may take a moment to start. Use fictional examples in the public demos.
 
-## Open-source work
+## Open-source contribution
 
-Selected pull requests with code, review discussion and current status on GitHub.
+### [Ditto · Bounty issue template](https://github.com/ditto-assistant/ditto-subnet/pull/3998)
 
-- [AstralDeep / LETS](https://github.com/AstralDeep/LETS/pull/88) — Client limits, deadline handling and resource ownership
-- [BasedHardware / Omi](https://github.com/BasedHardware/omi/pull/15267) — Date picker behavior near midnight
-- [crewAI](https://github.com/crewAIInc/crewAI/pull/7863) — Semantic caching for agent memory
-- [Ditto](https://github.com/ditto-assistant/ditto-subnet/pull/2060) — Contributor documentation
+I proposed a GitHub issue template to help contributors check the scope of a task and how a reviewer would verify it. The maintainers adapted the template in [PR #3998](https://github.com/ditto-assistant/ditto-subnet/pull/3998) and credited me as a co-author. The merged version makes the claim status explicit and separates acceptance criteria from payment terms.
+
+[Original proposal](https://github.com/ditto-assistant/ditto-subnet/pull/2060) · [Maintainer feedback](https://github.com/ditto-assistant/ditto-subnet/pull/2060#issuecomment-8110070808) · [Merged commit](https://github.com/ditto-assistant/ditto-subnet/commit/fe24ca661a3cc991aff8520488048595b2838ab4) · [Read the template](https://github.com/ditto-assistant/ditto-subnet/blob/fe24ca661a3cc991aff8520488048595b2838ab4/.github/ISSUE_TEMPLATE/bounty.md)
 
 ## Background
 
