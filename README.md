@@ -1,10 +1,16 @@
 # Mo Hasnen Chavhan
 
-I build Python APIs, data pipelines and machine learning systems. My recent work focuses on tracing payment discrepancies, validating incoming records and serving trained models.
+I build Python APIs, data pipelines and machine learning systems. My recent work includes planning bike transfers from live station data and tracing mismatches in card settlements.
 
 [Portfolio](https://hasnainchavhan.github.io/) · [LinkedIn](https://www.linkedin.com/in/mo-hasnen-chavhan-406234246/) · [Email](mailto:chavhanhasnain30@gmail.com) · [LeetCode](https://leetcode.com/u/Hasnain29)
 
 ## Selected engineering work
+
+### [StockRelay](https://github.com/HasnainChavhan/stockrelay) · Bike-share operations
+
+How far would a team need to move bikes to rebalance a network? I built a FastAPI planning desk with real Oslo station reports and 138,416 historical trips. A model proposes a distance limit, then a minimum-cost flow solver checks it.
+
+[Open StockRelay](https://stockrelay-oslo.onrender.com/) · [Inspect the allocation algorithm](https://github.com/HasnainChavhan/stockrelay/blob/main/relay/solver.py) · [Run the tests](https://github.com/HasnainChavhan/stockrelay/actions)
 
 ### [LedgerBridge](https://github.com/HasnainChavhan/ledgerbridge) · Payment reconciliation
 
