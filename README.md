@@ -4,6 +4,12 @@ I build Python APIs, data pipelines and machine learning systems. My recent work
 
 [Portfolio](https://hasnainchavhan.github.io/) · [LinkedIn](https://www.linkedin.com/in/mo-hasnen-chavhan-406234246/) · [Email](mailto:chavhanhasnain30@gmail.com) · [LeetCode](https://leetcode.com/u/Hasnain29)
 
+## Try the browser tools
+
+[Find parking in Singapore](https://hasnainchavhan.github.io/tools/?app=parksmart-pro) · [Explore public GitHub repositories](https://hasnainchavhan.github.io/tools/?app=codeatlas) · [Search your documents](https://hasnainchavhan.github.io/tools/?app=nexusrag)
+
+The parking finder shows when HDB last reported each location. CodeAtlas reads the public GitHub file tree. Document search ranks passages on your device and preserves line numbers in the export.
+
 ## Selected engineering work
 
 ### [StockRelay](https://github.com/HasnainChavhan/stockrelay) · Bike-share operations
@@ -14,7 +20,9 @@ How far would a team need to move bikes to rebalance a network? I built a FastAP
 
 ### [LedgerBridge](https://github.com/HasnainChavhan/ledgerbridge) · Payment reconciliation
 
-A fictional processor payout is $52.88 higher than expected. Five exceptions explain the difference. Open **PAY-005** to see why the engine counts both settlement rows in the total but refuses to match either one automatically.
+[Compare your ledger and payout CSVs](https://hasnainchavhan.github.io/tools/?app=ledgerbridge) in the browser. Duplicate references go to manual review even when their totals agree. Files stay on your device.
+
+In the separate API sandbox, a fictional processor payout is $52.88 higher than expected. Five exceptions explain the difference. Open **PAY-005** to see why the engine counts both settlement rows in the total but refuses to match either one automatically.
 
 The API keeps currencies separate and records dispute updates in a transaction. The tests cover conflicting writes, incomplete audit histories and 200 randomized batches.
 
@@ -22,16 +30,16 @@ The API keeps currencies separate and records dispute updates in a transaction. 
 
 | Project | What to try | Implementation |
 | --- | --- | --- |
-| [AegisML](https://github.com/HasnainChavhan/aegisml) | [Run a churn prediction](https://aegisml-churn.onrender.com/) and compare it with held-out metrics on synthetic data. | XGBoost, MLflow, FastAPI |
+| [AegisML](https://github.com/HasnainChavhan/aegisml) | [Compare alert thresholds](https://hasnainchavhan.github.io/tools/?app=aegisml) on real UCI churn data or your own predictions. | Random forest benchmark · [Separate XGBoost API](https://aegisml-churn.onrender.com/) |
 | [PulseETL](https://github.com/HasnainChavhan/pulse-etl) | [Process an event batch](https://pulse-etl-workspace.onrender.com/) and inspect rejected and duplicate records. | Python, data validation, SQL |
 | [Catalyst IDE](https://github.com/HasnainChavhan/catalyst-ide) | [Analyze a TypeScript file](https://catalyst-ide.onrender.com/), export the workspace and restore it locally. | React, Babel, Vite |
-| [CodeLens BI](https://github.com/HasnainChavhan/codelens-bi) | [Filter sample orders](https://codelens-bi.onrender.com/) and compare revenue and customer segments. | SQL, pandas, Dash |
+| [CodeLens BI](https://github.com/HasnainChavhan/codelens-bi) | [Explore historical retail sales](https://hasnainchavhan.github.io/tools/?app=codelens-bi) or upload daily totals and drill into individual months. | Browser analytics · [Separate Dash example](https://codelens-bi.onrender.com/) |
 
 More live applications include [Kira Document Evidence](https://kira-document-evidence.onrender.com/), [Kira Speech Studio](https://kira-multilingual-tts.onrender.com/) and [LeadForge](https://hasnainchavhan.github.io/apps/leadforge/).
 
 [All projects](https://hasnainchavhan.github.io/#projects) · [Deployment and testing notes](https://github.com/HasnainChavhan/HasnainChavhan.github.io/blob/main/docs/DEPLOYMENT_STATUS.md) · [Python algorithms](https://github.com/HasnainChavhan/algolab)
 
-Free web services may take a moment to start. Use fictional examples in the public demos.
+Free web services may take a moment to start. Use nonsensitive inputs with hosted services. [See the public browser test run](https://github.com/HasnainChavhan/HasnainChavhan.github.io/actions/runs/53189322681).
 
 ## Open-source contribution
 
