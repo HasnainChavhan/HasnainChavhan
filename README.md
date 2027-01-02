@@ -4,11 +4,13 @@ I build Python APIs, data pipelines and machine learning systems. My recent work
 
 [Portfolio](https://hasnainchavhan.github.io/) · [LinkedIn](https://www.linkedin.com/in/mo-hasnen-chavhan-406234246/) · [Email](mailto:chavhanhasnain30@gmail.com) · [LeetCode](https://leetcode.com/u/Hasnain29)
 
-## Try the browser tools
+## [Open MHC Tools](https://hasnainchavhan.github.io/tools/)
 
-[Find parking in Singapore](https://hasnainchavhan.github.io/tools/?app=parksmart-pro#overview) · [Explore public GitHub repositories](https://hasnainchavhan.github.io/tools/?app=codeatlas#overview) · [Search your documents](https://hasnainchavhan.github.io/tools/?app=nexusrag#overview)
+Search 19 apps without signing up. Save favorites and reports in your browser, or install the directory on a supported device.
 
-The parking finder shows when HDB last reported each location. CodeAtlas reads the public GitHub file tree. Document search ranks passages on your device and preserves line numbers in the export.
+[Find parking in Singapore](https://hasnainchavhan.github.io/tools/parksmart-pro/) · [Explore public GitHub repositories](https://hasnainchavhan.github.io/tools/codeatlas/) · [Search your documents](https://hasnainchavhan.github.io/tools/nexusrag/)
+
+The parking finder shows when HDB last reported each location. CodeAtlas reads public GitHub trees or inventories local files offline. Document search ranks passages on your device and preserves line numbers in the export.
 
 ## Selected engineering work
 
@@ -16,11 +18,11 @@ The parking finder shows when HDB last reported each location. CodeAtlas reads t
 
 How far would a team need to move bikes to rebalance a network? I built a FastAPI planning desk with real Oslo station reports and 138,416 historical trips. A model proposes a distance limit, then a minimum-cost flow solver checks it.
 
-[Check station capacity](https://hasnainchavhan.github.io/tools/?app=stockrelay#overview) · [Plan transfers](https://stockrelay-oslo.onrender.com/) · [Inspect the allocation algorithm](https://github.com/HasnainChavhan/stockrelay/blob/main/relay/solver.py) · [Run the tests](https://github.com/HasnainChavhan/stockrelay/actions)
+[Check station capacity](https://hasnainchavhan.github.io/tools/stockrelay/) · [Plan transfers](https://stockrelay-oslo.onrender.com/) · [Inspect the allocation algorithm](https://github.com/HasnainChavhan/stockrelay/blob/main/relay/solver.py) · [Run the tests](https://github.com/HasnainChavhan/stockrelay/actions)
 
 ### [LedgerBridge](https://github.com/HasnainChavhan/ledgerbridge) · Payment reconciliation
 
-[Compare your ledger and payout CSVs](https://hasnainchavhan.github.io/tools/?app=ledgerbridge#overview) in the browser. Duplicate references go to manual review even when their totals agree. Files stay on your device.
+[Compare your ledger and payout CSVs](https://hasnainchavhan.github.io/tools/ledgerbridge/) in the browser. Duplicate references go to manual review even when their totals agree. Files stay on your device.
 
 In the separate API sandbox, a fictional processor payout is $52.88 higher than expected. Five exceptions explain the difference. Open **PAY-005** to see why the engine counts both settlement rows in the total but refuses to match either one automatically.
 
@@ -30,16 +32,16 @@ The API keeps currencies separate and records dispute updates in a transaction. 
 
 | Project | What to try | Implementation |
 | --- | --- | --- |
-| [AegisML](https://github.com/HasnainChavhan/aegisml) | [Compare alert thresholds](https://hasnainchavhan.github.io/tools/?app=aegisml#overview) on real UCI churn data or your own predictions. | Random forest benchmark · [Separate XGBoost API](https://aegisml-churn.onrender.com/) |
-| [PulseETL](https://github.com/HasnainChavhan/pulse-etl) | [Prepare an event batch](https://hasnainchavhan.github.io/tools/?app=pulse-etl#overview) and inspect duplicates before running the Python pipeline. | Python, data validation, SQL |
-| [Catalyst IDE](https://github.com/HasnainChavhan/catalyst-ide) | [Import a public repository](https://catalyst-ide.onrender.com/), edit related files and review a proposed change before applying it. | React 18, Monaco, Babel · [Browser tests](https://github.com/HasnainChavhan/catalyst-ide/actions/runs/53193537131) |
-| [CodeLens BI](https://github.com/HasnainChavhan/codelens-bi) | [Explore historical retail sales](https://hasnainchavhan.github.io/tools/?app=codelens-bi#overview) or upload daily totals and drill into individual months. | Browser analytics · [Separate Dash example](https://codelens-bi.onrender.com/) |
+| [AegisML](https://github.com/HasnainChavhan/aegisml) | [Compare alert thresholds](https://hasnainchavhan.github.io/tools/aegisml/) on real UCI churn data or your own predictions. | Random forest benchmark · [Separate XGBoost API](https://aegisml-churn.onrender.com/) |
+| [PulseETL](https://github.com/HasnainChavhan/pulse-etl) | [Prepare an event batch](https://hasnainchavhan.github.io/tools/pulse-etl/) and inspect duplicates before running the Python pipeline. | Python, data validation, SQL |
+| [Catalyst IDE](https://github.com/HasnainChavhan/catalyst-ide) | [Import a public repository](https://catalyst-ide.onrender.com/), edit related files and review a proposed change before applying it. | React 18, Monaco, Babel · [Browser tests](https://github.com/HasnainChavhan/catalyst-ide/actions/runs/53273201762) |
+| [CodeLens BI](https://github.com/HasnainChavhan/codelens-bi) | [Explore historical retail sales](https://hasnainchavhan.github.io/tools/codelens-bi/) or upload daily totals and drill into individual months. | Browser analytics · [Separate Dash example](https://codelens-bi.onrender.com/) |
 
-More live applications include [Kira Document Evidence](https://hasnainchavhan.github.io/tools/?app=kira-document-evidence#overview), [Kira Speech Studio](https://hasnainchavhan.github.io/tools/?app=kira-speech-studio#overview) and [LeadForge](https://hasnainchavhan.github.io/tools/?app=leadforge#overview).
+More live applications include [Kira Document Evidence](https://hasnainchavhan.github.io/tools/kira-document-evidence/), [Kira Speech Studio](https://hasnainchavhan.github.io/tools/kira-speech-studio/) and [LeadForge](https://hasnainchavhan.github.io/tools/leadforge/).
 
 [All projects](https://hasnainchavhan.github.io/#projects) · [Deployment and testing notes](https://github.com/HasnainChavhan/HasnainChavhan.github.io/blob/main/docs/DEPLOYMENT_STATUS.md) · [Python algorithms](https://github.com/HasnainChavhan/algolab)
 
-Free web services may take a moment to start. Use nonsensitive inputs with hosted services. [See the public browser test run](https://github.com/HasnainChavhan/HasnainChavhan.github.io/actions/runs/53272071242).
+Free web services may take a moment to start. Use nonsensitive inputs with hosted services. [See the public browser test run](https://github.com/HasnainChavhan/HasnainChavhan.github.io/actions/runs/53273549170).
 
 ## Open-source contribution
 
